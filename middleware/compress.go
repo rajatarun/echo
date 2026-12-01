@@ -129,7 +129,7 @@ func (config GzipConfig) ToMiddleware() (echo.MiddlewareFunc, error) {
 						if grw.wroteHeader {
 							rw.WriteHeader(grw.code)
 						}
-						// We have to reset response to it's pristine state when
+						// We have to reset response to its pristine state when
 						// nothing is written to body or error is returned.
 						// See issue #424, #407.
 						c.SetResponse(rw)
