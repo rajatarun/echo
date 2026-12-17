@@ -55,7 +55,7 @@ type StartConfig struct {
 	// GracefulTimeout is timeout value (defaults to 10sec) graceful shutdown will wait for server to handle ongoing requests
 	// before shutting down the server.
 	GracefulTimeout time.Duration
-	// OnShutdownError is called when graceful shutdown results an error. for example when listeners are not shut down within
+	// OnShutdownError is called when graceful shutdown results in an error. for example when listeners are not shut down within
 	// given timeout
 	OnShutdownError func(err error)
 
