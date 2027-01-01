@@ -22,7 +22,7 @@ Otherwise, you might give someone a chance of deceiving you. **A security risk!*
 
 To retrieve IP address reliably/securely, you must let your application be aware of the entire architecture of your infrastructure.
 In Echo, this can be done by configuring `Echo#IPExtractor` appropriately.
-This guides show you why and how.
+This guide shows you why and how.
 
 > Note: if you don't set `Echo#IPExtractor` explicitly, Echo uses the IP address of the direct peer
 > (`http.Request.RemoteAddr`), which is the proxy's address when the application is behind a proxy.
